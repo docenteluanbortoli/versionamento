@@ -1,3 +1,4 @@
 console.log("Olá Mundo");
 console.log("Hello World");
-console.log("Tudo bem?")
+let soma = 5 + 2;
+console.log(soma);
